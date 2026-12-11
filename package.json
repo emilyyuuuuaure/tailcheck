@@ -1,0 +1,35 @@
+{
+  "name": "tailcheck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pre-swap check for long-tail Solana tokens, using CoinGecko onchain data.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "tsx --experimental-test-module-mocks --test lib/stance.test.ts lib/wallet.test.ts"
+  },
+  "dependencies": {
+    "@solana/wallet-adapter-base": "^0.9.23",
+    "@solana/wallet-adapter-coinbase": "^0.1.24",
+    "@solana/wallet-adapter-phantom": "^0.9.30",
+    "@solana/wallet-adapter-react": "^0.15.35",
+    "@solana/wallet-adapter-react-ui": "^0.9.35",
+    "@solana/wallet-adapter-solflare": "^0.6.34",
+    "@solana/wallet-adapter-trust": "^0.1.18",
+    "@solana/web3.js": "^1.98.0",
+    "next": "^14.2.25",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.25",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.2"
+  }
+}

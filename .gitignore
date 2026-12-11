@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+coverage
+tsconfig.tsbuildinfo
+
+# Local design-tool output and a copied brand DESIGN.md. Not part of the app; keep out of the public repo.
+.taste-skill/
+.unslop-anything/
+DESIGN.md

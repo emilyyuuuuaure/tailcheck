@@ -46,7 +46,7 @@ npm start
 
 `npm test` runs the reading rules against fixed inputs, so a quiet token is not marked Avoid and a missing number is not invented. It also tests the wallet holdings route, including bad request bodies and invalid addresses.
 
-There is no hosted demo URL in this submission. The steps above are the whole path. The public API is enough to check a mint, browse pools, scan a pasted wallet, and open the Blink.
+The live demo is https://tailcheck-beta.vercel.app. The public API is enough to check a mint, browse pools, scan a pasted wallet, and open the Blink.
 
 ## Environment
 
